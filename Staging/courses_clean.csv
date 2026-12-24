@@ -1,0 +1,51 @@
+course_id,course_name,credits,department
+1,Geography Philosophy,5.0,Music
+2,Mathematics Philosophy,3.0,Mathematics
+3,Biology Philosophy,5.0,Design Psychology Nursing
+4,Biology Economics Mathematics,3.0,Theatre
+5,Education,2.0,Law
+6,Economics History,2.0,Theatre Pharmacy Arts
+7,Computer,4.0,Engineering
+8,Psychology,4.0,Health Computer
+9,Art,3.0,Engineering Arts
+10,Design Physics Art,4.0,Technology Nursing
+11,Philosophy,5.0,Psychology Health Design
+12,Geography,5.0,Law Design
+13,Design,2.0,Music Computer
+14,Geography Sociology History,3.0,Psychology Nursing
+15,Chemistry,4.0,Arts Mathematics
+16,Engineering Music Economics,2.0,Unknown
+17,Mathematics,4.0,Communication Environmental
+18,Biology Linguistics,4.0,Computer
+19,Biology Engineering,1.0,Psychology Law Design
+20,Engineering Psychology,2.0,Psychology Law
+21,Sociology,5.0,Design
+22,Philosophy Engineering,2.0,Unknown
+23,Geography,2.0,Mathematics Theatre
+24,Theatre Engineering Political,5.0,Communication
+25,Art Biology,2.0,Science Nursing Social
+26,Design,1.0,Business Computer
+27,Engineering Art Chemistry,1.0,Design
+28,Engineering Literature Economics,3.0,Environmental Nursing
+29,Sociology,1.0,Music Law
+30,Statistics Philosophy Art,2.0,Mathematics
+31,Statistics Political,3.0,Social
+32,Theatre,3.0,Design Mathematics
+33,History Biology Political,4.0,Engineering
+34,Engineering Mathematics,5.0,Design Pharmacy
+35,Psychology,4.0,Arts Technology Law
+36,Design,5.0,Communication Social
+37,Computer Geography,4.0,Environmental
+38,Psychology Engineering Education,4.0,Music
+39,Design Philosophy History,4.0,Technology Arts
+40,History Chemistry,3.0,Unknown
+41,Statistics Chemistry Mathematics,3.0,Design Communication
+42,Physics,2.0,Information
+43,Political,3.0,Unknown
+44,Theatre Psychology Philosophy,4.0,Pharmacy Humanities Science
+45,Statistics,3.0,Computer Technology Humanities
+46,Literature,3.0,Arts Humanities Science
+47,Education Literature,3.0,Law
+48,Mathematics Chemistry,4.0,Theatre Nursing Law
+49,Geography,2.0,Business Pharmacy Environmental
+50,Design Literature Biology,2.0,Education Pharmacy Music

@@ -1,0 +1,101 @@
+grade_id,student_id,first_name,last_name,course_name,department,credits,grade,grade_point,semester
+1,62,Mila,Taylor,Geography Philosophy,Music,5.0,A,2.23,Fall
+2,63,Noah,Andersen,Statistics Political,Social,3.0,C,1.88,Spring
+3,136,Unknown,Unknown,Design,Music Computer,2.0,A,2.34,Spring
+4,115,Unknown,Unknown,Psychology,Health Computer,4.0,D,1.39,Fall
+5,57,Deniz,Novak,Engineering Psychology,Psychology Law,2.0,A,2.39,Fall
+6,188,Unknown,Unknown,Engineering Psychology,Psychology Law,2.0,A,2.18,Spring
+7,101,Unknown,Unknown,Theatre Engineering Political,Communication,5.0,D,2.72,Fall
+8,23,Ravi,Bennett,Art Biology,Science Nursing Social,2.0,C,1.38,Fall
+9,77,David,Castro,Psychology,Health Computer,4.0,C,3.64,Fall
+10,133,Unknown,Unknown,Theatre Psychology Philosophy,Pharmacy Humanities Science,4.0,A,2.57,Fall
+11,78,Laura,Fischer,Geography Sociology History,Psychology Nursing,3.0,C,1.5,Fall
+12,22,Kai,Hassan,Engineering Literature Economics,Environmental Nursing,3.0,A,2.08,Spring
+13,69,Selin,Kaya,Geography Sociology History,Psychology Nursing,3.0,F,2.43,Summer
+14,98,Mateo,Nakamura,Design Physics Art,Technology Nursing,4.0,A,1.57,Spring
+15,151,Unknown,Unknown,Psychology,Arts Technology Law,4.0,A,1.56,Fall
+16,27,Selin,Kim,Psychology,Health Computer,4.0,D,2.2,Summer
+17,139,Unknown,Unknown,Biology Philosophy,Design Psychology Nursing,5.0,A,1.13,Fall
+18,165,Unknown,Unknown,Engineering Literature Economics,Environmental Nursing,3.0,A,3.39,Spring
+19,190,Unknown,Unknown,Statistics Political,Social,3.0,A,1.79,Spring
+20,135,Unknown,Unknown,Philosophy,Psychology Health Design,5.0,A,1.39,Spring
+21,177,Unknown,Unknown,Engineering Music Economics,Unknown,2.0,C,1.53,Fall
+22,178,Unknown,Unknown,Psychology,Arts Technology Law,4.0,B,3.08,Summer
+23,53,Carlos,Khan,Art Biology,Science Nursing Social,2.0,D,0.93,Summer
+24,171,Unknown,Unknown,Chemistry,Arts Mathematics,4.0,A,1.29,Spring
+25,78,Laura,Fischer,Computer,Engineering,4.0,A,3.13,Fall
+26,120,Unknown,Unknown,Geography,Mathematics Theatre,2.0,C,2.85,Fall
+27,119,Unknown,Unknown,Geography,Mathematics Theatre,2.0,A,1.97,Fall
+28,110,Unknown,Unknown,Theatre Psychology Philosophy,Pharmacy Humanities Science,4.0,A,2.6,Fall
+29,123,Unknown,Unknown,Statistics Political,Social,3.0,B,2.29,Spring
+30,163,Unknown,Unknown,Theatre,Design Mathematics,3.0,C,1.02,Spring
+31,60,Anna,Wright,Sociology,Music Law,1.0,B,1.69,Fall
+32,99,Noah,Rossi,Engineering Literature Economics,Environmental Nursing,3.0,A,2.13,Spring
+33,169,Unknown,Unknown,Theatre Engineering Political,Communication,5.0,A,1.69,Spring
+34,29,James,Fischer,Literature,Arts Humanities Science,3.0,A,1.6,Fall
+35,172,Unknown,Unknown,Literature,Arts Humanities Science,3.0,B,2.14,Spring
+36,82,Omar,Tanaka,Computer,Engineering,4.0,C,1.32,Fall
+37,139,Unknown,Unknown,Statistics Chemistry Mathematics,Design Communication,3.0,A,2.17,Summer
+38,96,Tariq,Rossi,Design,Business Computer,1.0,A,1.99,Fall
+39,32,Fatima,Murphy,History Chemistry,Unknown,3.0,C,1.64,Fall
+40,180,Unknown,Unknown,Chemistry,Arts Mathematics,4.0,D,2.72,Fall
+41,7,Chen,Lee,History Biology Political,Engineering,4.0,D,1.8,Fall
+42,57,Deniz,Novak,Design Philosophy History,Technology Arts,4.0,A,2.75,Spring
+43,62,Mila,Taylor,Statistics Chemistry Mathematics,Design Communication,3.0,A,1.49,Fall
+44,27,Selin,Kim,Design,Business Computer,1.0,B,1.71,Spring
+45,158,Unknown,Unknown,Mathematics Philosophy,Mathematics,3.0,C,3.02,Fall
+46,168,Unknown,Unknown,Biology Engineering,Psychology Law Design,1.0,A,2.5,Fall
+47,151,Unknown,Unknown,Education,Law,2.0,A,0.74,Spring
+48,151,Unknown,Unknown,Psychology Engineering Education,Music,4.0,A,2.61,Spring
+49,182,Unknown,Unknown,Sociology,Design,5.0,A,2.0,Fall
+50,126,Unknown,Unknown,Statistics,Computer Technology Humanities,3.0,B,2.67,Fall
+51,101,Unknown,Unknown,Geography,Law Design,5.0,B,1.67,Fall
+52,55,Victor,Lee,History Biology Political,Engineering,4.0,F,1.11,Fall
+53,1,Ben,Gomez,Geography Philosophy,Music,5.0,C,2.48,Spring
+54,159,Unknown,Unknown,Political,Unknown,3.0,A,2.15,Fall
+55,200,Unknown,Unknown,Biology Linguistics,Computer,4.0,B,2.23,Fall
+56,64,Isaac,Baker,Theatre,Design Mathematics,3.0,A,1.59,Spring
+57,190,Unknown,Unknown,Education,Law,2.0,B,1.33,Fall
+58,2,Ben,Jensen,Philosophy,Psychology Health Design,5.0,A,2.02,Summer
+59,155,Unknown,Unknown,Design Literature Biology,Education Pharmacy Music,2.0,F,2.68,Spring
+60,108,Unknown,Unknown,Design Philosophy History,Technology Arts,4.0,B,1.35,Fall
+61,151,Unknown,Unknown,Education Literature,Law,3.0,A,1.76,Fall
+62,142,Unknown,Unknown,Chemistry,Arts Mathematics,4.0,C,2.69,Spring
+63,23,Ravi,Bennett,Statistics,Computer Technology Humanities,3.0,B,2.14,Fall
+64,178,Unknown,Unknown,Geography Philosophy,Music,5.0,B,1.93,Spring
+65,192,Unknown,Unknown,Theatre Engineering Political,Communication,5.0,A,2.43,Fall
+66,110,Unknown,Unknown,Design Physics Art,Technology Nursing,4.0,D,1.75,Spring
+67,19,Laura,Wang,Engineering Psychology,Psychology Law,2.0,A,1.19,Spring
+68,143,Unknown,Unknown,Literature,Arts Humanities Science,3.0,A,1.81,Fall
+69,49,Nour,Sato,Education Literature,Law,3.0,B,1.97,Fall
+70,108,Unknown,Unknown,Theatre Psychology Philosophy,Pharmacy Humanities Science,4.0,F,2.68,Fall
+71,63,Noah,Andersen,Psychology,Health Computer,4.0,B,2.12,Fall
+72,90,David,Costa,Engineering Music Economics,Unknown,2.0,C,1.28,Fall
+73,196,Unknown,Unknown,Education,Law,2.0,C,1.25,Spring
+74,171,Unknown,Unknown,Geography Philosophy,Music,5.0,B,2.97,Spring
+75,155,Unknown,Unknown,Biology Linguistics,Computer,4.0,C,2.51,Fall
+76,51,Leo,Kaya,Engineering Music Economics,Unknown,2.0,A,2.5,Spring
+77,127,Unknown,Unknown,Education,Law,2.0,A,2.58,Spring
+78,66,Leo,Jensen,Sociology,Design,5.0,F,2.13,Spring
+79,199,Unknown,Unknown,Geography,Business Pharmacy Environmental,2.0,A,2.36,Fall
+80,63,Noah,Andersen,Geography,Mathematics Theatre,2.0,A,1.57,Fall
+81,191,Unknown,Unknown,Sociology,Design,5.0,A,2.0,Spring
+82,4,Pedro,Weber,Theatre Engineering Political,Communication,5.0,A,1.76,Fall
+83,134,Unknown,Unknown,Computer,Engineering,4.0,A,2.25,Fall
+84,18,Daniel,Klein,Physics,Information,2.0,A,1.45,Spring
+85,173,Unknown,Unknown,Psychology Engineering Education,Music,4.0,A,2.47,Fall
+86,137,Unknown,Unknown,Statistics,Computer Technology Humanities,3.0,A,1.28,Summer
+87,194,Unknown,Unknown,Statistics,Computer Technology Humanities,3.0,A,1.06,Fall
+88,5,Lena,Torres,Design,Business Computer,1.0,A,2.12,Fall
+89,161,Unknown,Unknown,Design,Music Computer,2.0,B,1.78,Fall
+90,48,Ines,Schmidt,Psychology,Health Computer,4.0,A,2.92,Fall
+91,166,Unknown,Unknown,Design Philosophy History,Technology Arts,4.0,B,2.13,Spring
+92,119,Unknown,Unknown,Design Literature Biology,Education Pharmacy Music,2.0,A,1.9,Spring
+93,133,Unknown,Unknown,Mathematics Chemistry,Theatre Nursing Law,4.0,C,1.88,Fall
+94,156,Unknown,Unknown,Physics,Information,2.0,A,1.89,Fall
+95,13,Arjun,Tanaka,Physics,Information,2.0,A,2.92,Summer
+96,56,Julia,Carter,Design,Music Computer,2.0,A,1.85,Fall
+97,86,Zoe,Reyes,Engineering Literature Economics,Environmental Nursing,3.0,D,1.98,Fall
+98,103,Unknown,Unknown,History Chemistry,Unknown,3.0,D,2.47,Spring
+99,53,Carlos,Khan,Design Philosophy History,Technology Arts,4.0,C,2.91,Fall
+100,184,Unknown,Unknown,Education Literature,Law,3.0,A,1.4,Fall
